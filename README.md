@@ -1,4 +1,4 @@
-# 🤖 Marvellous SmartHire AI Agent
+ipp# 🤖 Marvellous SmartHire AI Agent
 
 An AI-powered Mock Interview Agent developed using Python and Llama 3 through Ollama. This project conducts technical mock interviews, evaluates student answers, provides feedback, calculates scores, and generates interview reports.
 
@@ -152,7 +152,7 @@ Each report includes:
 
 ## 👨‍💻 Author
 
-**Piyush Manohar Khairnar**
+**Vaibhav Mukund Kulkarni**
 
 AI / ML / Python Developer
 
